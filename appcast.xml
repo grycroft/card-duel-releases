@@ -3,6 +3,14 @@
     <channel>
         <title>Card Duel</title>
         <item>
+            <title>0.9.6</title>
+            <pubDate>Thu, 10 Dec 2026 17:48:42 +0000</pubDate>
+            <sparkle:version>96</sparkle:version>
+            <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/grycroft/card-duel-releases/releases/download/v0.9.6/CardDuel-Mac-0.9.6.zip" length="490179002" type="application/octet-stream" sparkle:edSignature="ANvpU8BQdSQ4a7pLTV9jRf9mAK4dk7M/HwsmNa/Y4+NeaPyD+Gd9Yk1rfxL7UF146spJ7Kiyqso+ODISU8x+Ag=="/>
+        </item>
+        <item>
             <title>0.9.5</title>
             <pubDate>Thu, 10 Dec 2026 15:36:11 +0000</pubDate>
             <sparkle:version>95</sparkle:version>
