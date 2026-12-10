@@ -3,11 +3,11 @@
     <channel>
         <title>Card Duel for Windows</title>
         <item>
-            <title>Card Duel 0.9.6</title>
-            <pubDate>Thu, 10 Dec 2026 17:52:25 +0000</pubDate>
-            <sparkle:version>0.9.6</sparkle:version>
+            <title>Card Duel 0.9.7</title>
+            <pubDate>Thu, 10 Dec 2026 20:45:51 +0000</pubDate>
+            <sparkle:version>0.9.7</sparkle:version>
             <sparkle:os>windows</sparkle:os>
-            <enclosure url="https://github.com/grycroft/card-duel-releases/releases/download/v0.9.6/CardDuel-Windows-0.9.6.zip" sparkle:edSignature="XXulfkO/Bq80SeMqjrUpu1LKZOgxxwrl8WWMIe+i/V1gN3ApzvXrLj0SwopaC5V2l+TtWUNKxXZCCrGJUN01Cw==" length="480684156" type="application/octet-stream"/>
+            <enclosure url="https://github.com/grycroft/card-duel-releases/releases/download/v0.9.7/CardDuel-Windows-0.9.7.zip" sparkle:edSignature="D4GwDx20uEjYfOVL8967ulUhiEjdDY/N6Xt/V7wsdd1RrESLTI88k5pjQrpoVlgLyGVcGQLYY+/rgVfxNcDVAg==" length="481209916" type="application/octet-stream"/>
         </item>
     </channel>
 </rss>
